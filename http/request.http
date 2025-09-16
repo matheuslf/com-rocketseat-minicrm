@@ -1,0 +1,37 @@
+### POST criar cliente
+POST http://localhost:8080/clientes
+Content-Type: application/json
+
+{
+  "nome" : "Matheus Leandro Ferreira",
+  "email" : "matheusleandroferreira@gmail.com"
+}
+
+###
+
+GET http://localhost:8080/clientes
+
+### POST adicionar um contato no cliente
+POST http://localhost:8080/clientes/9999/contatos
+Content-Type: application/json
+
+{
+  "tipo" : "telefone",
+  "valor" : "123"
+}
+
+###
+
+GET http://localhost:8080/clientes/1/contatosʋ
+
+
+
+
+
+
+
+
+
+
+
+
